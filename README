@@ -1,0 +1,37 @@
+# Diabetes Prediction Using Machine Learning
+
+## Project Overview
+This project aims to develop a machine learning model for predicting diabetes and prediabetes based on health-related data.
+
+## Project Status
+🚧 Work in Progress
+
+## Objectives
+- Exploring and analyzing the dataset
+- Performing data preprocessing and cleaning
+- Identifying relevant features
+- Training and evaluating machine learning models
+- Improving prediction performance
+
+## Technologies
+- Python
+- NumPy
+- Pandas
+- Scikit-learn
+- Matplotlib
+- Seaborn
+
+## Current Progress
+- Initial project structure
+- Dataset exploration
+- Data preprocessing (in progress)
+- Model development (planned)
+
+## Future Improvements
+- Model comparison
+- Hyperparameter tuning
+- Model evaluation using appropriate classification metrics
+- Improving model performance
+
+## Author
+Melika Faghihi
